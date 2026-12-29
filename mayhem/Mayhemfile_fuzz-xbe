@@ -1,0 +1,10 @@
+project: savantenvs/cle
+target: fuzz-xbe
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-xbe/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-xbe
+    libfuzzer: true
+    max_length: 200000
+    timeout: 30

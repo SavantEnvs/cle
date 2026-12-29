@@ -1,0 +1,10 @@
+project: savantenvs/cle
+target: fuzz-ihex
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-ihex/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-ihex
+    libfuzzer: true
+    max_length: 100000
+    timeout: 30

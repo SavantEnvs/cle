@@ -1,0 +1,10 @@
+project: savantenvs/cle
+target: fuzz-coff
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-coff/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-coff
+    libfuzzer: true
+    max_length: 100000
+    timeout: 30

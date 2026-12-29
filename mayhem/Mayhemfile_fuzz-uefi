@@ -1,0 +1,7 @@
+project: savantenvs/cle
+target: fuzz-uefi
+cmds:
+  - cmd: /mayhem/fuzz-uefi
+    libfuzzer: true
+    max_length: 100000
+    timeout: 30

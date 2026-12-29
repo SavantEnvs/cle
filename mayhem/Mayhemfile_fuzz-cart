@@ -1,0 +1,10 @@
+project: savantenvs/cle
+target: fuzz-cart
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-cart/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-cart
+    libfuzzer: true
+    max_length: 100000
+    timeout: 30
